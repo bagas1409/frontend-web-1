@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* optional: global reset kecil */
+html,
+body {
+  height: 100%;
+}
